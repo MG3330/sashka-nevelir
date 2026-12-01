@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Сашка Невелир — идеи роликов</title>
+  <meta name="description" content="Контент-план Сашки Невелира. Идеи испытаний инструмента и подготовка к съёмке.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="home" href="#">СН<span>Контент-план</span></a>
+    <a class="button" href="#shoot">Список на съёмку <span id="selected-count">0</span></a>
+  </header>
+  <main>
+    <section class="intro">
+      <p class="eyebrow">Будущие выпуски</p>
+      <h1>Сашка Невелир</h1>
+      <div class="intro-bottom">
+        <p>Испытываем инструмент.<br>Выбираем, что снимаем дальше.</p>
+        <p class="instructions">Открой карточку, чтобы посмотреть сцен-план.<br>Отметь идеи, которые берём на съёмку.</p>
+      </div>
+    </section>
+    <section aria-labelledby="ideas-title">
+      <div class="section-heading"><h2 id="ideas-title">Идеи роликов</h2><span id="idea-count"></span></div>
+      <div class="ideas" id="ideas"></div>
+    </section>
+    <section class="shoot" id="shoot" aria-labelledby="shoot-title">
+      <div class="shoot-heading"><p class="eyebrow">Подготовка</p><h2 id="shoot-title">Что берём<br>на съёмку?</h2></div>
+      <div id="packing" aria-live="polite"></div>
+    </section>
+  </main>
+  <footer>
+    <a href="https://docs.google.com/spreadsheets/d/1LbBN4uL6JWRFkdCqsN4P_w_JmTdSYr8bn9Ywum5kTGM/edit">Google Таблица</a>
+    <details class="credits"><summary>Об иллюстрациях</summary><p>Обложки передают тему будущих роликов. Фотографии — Chris Robert / <a href="https://unsplash.com/photos/S8ayR9n4l4E">Unsplash</a>, <a href="https://sporting.ru/competitions/kubok-rossii-1-etap-2026">Sporting.ru</a>, Frank Schlichting / <a href="https://www.blinker.de/angelmethoden/raubfischangeln/angeltipps/eisangeln-heisse-tipps-fuer-mehr-erfolg/">BLINKER</a>, <a href="https://u-pull-it.com/blog/a-beginners-guide-to-cutting-body-panels-and-sheet-metal">U Pull It</a>. Фото перфоратора — из материалов канала.</p></details>
+  </footer>
+  <script src="app.js" defer></script>
+</body>
+</html>
